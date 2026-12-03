@@ -1,0 +1,21 @@
+<% include('partials/header') %>
+
+<section class="container secao">
+  <h1 class="titulo-pagina">Login</h1>
+  <p class="descricao-pagina">Acesse sua conta para continuar.</p>
+
+  <form id="formLogin" class="formulario">
+    <div class="campo">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div class="campo">
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" required>
+    </div>
+    <button type="submit" class="botao">Entrar</button>
+  </form>
+
+</section>
+
+<%- include('partials/footer') %>
